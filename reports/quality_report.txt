@@ -1,0 +1,473 @@
+============================================================
+  RAPPORT DE QUALITÉ — Oh Baby Cry Dataset
+============================================================
+
+  Fichiers analysés : 650
+  Fichiers avec problème : 344 (52.9%)
+
+────────────────────────────────────────────────────────────
+  CLASSE : HUNGRY  (200 fichiers)
+────────────────────────────────────────────────────────────
+  Durée   : moy=6.91s  min=6.48s  max=7.06s  std=0.12s
+  RMS     : moy=0.0800  min=0.0002
+  Silences: 33 fichier(s) quasi-silencieux
+  Problèmes: 114
+
+    ⚠  android_0e18b07e-760a-4b94-9987-04b00e9cf8c5-1436850664583-1.7-f-26-hu.wav
+       → quasi-silencieux (RMS=0.0012)
+    ⚠  android_129103c7-73da-492e-be7c-5a85387b8344-1430560492488-1.7-m-04-hu.wav
+       → quasi-silencieux (RMS=0.0002)
+    ⚠  android_129103c7-73da-492e-be7c-5a85387b8344-1430560574311-1.7-m-26-hu.wav
+       → quasi-silencieux (RMS=0.0015)
+    ⚠  android_177dc72e-d0f8-47ef-a5a7-3b46878e11a0-1430736533767-1.7-f-26-hu.wav
+       → clipping (peak=1.000)
+    ⚠  android_3c51dedc-6e4c-47dd-a179-86a25e95f1ef-1430651019625-1.7-m-04-hu.wav
+       → clipping (peak=1.000)
+    ⚠  android_3d3e244d-20b1-4ec3-9732-92dcd14ff35a-1436961241219-1.7-m-72-hu.wav
+       → clipping (peak=1.000)
+    ⚠  android_40a4c760-facf-4911-b0a6-22eccc3ab18d-1430466260366-1.7-f-26-hu.wav
+       → clipping (peak=1.000)
+    ⚠  android_40a4c760-facf-4911-b0a6-22eccc3ab18d-1430477691332-1.7-f-26-hu.wav
+       → clipping (peak=1.000)
+    ⚠  android_40a4c760-facf-4911-b0a6-22eccc3ab18d-1430477717469-1.7-f-26-hu.wav
+       → clipping (peak=1.000)
+    ⚠  android_40a4c760-facf-4911-b0a6-22eccc3ab18d-1430477780076-1.7-f-26-hu.wav
+       → clipping (peak=1.000)
+    ⚠  android_52dfc27a-fbc4-4d9f-bbcf-6406c919324a-1430041657947-1.7-m-26-hu.wav
+       → clipping (peak=1.000)
+    ⚠  android_549a46d8-9c84-430e-ade8-97eae2bef787-1430130686288-1.7-m-48-hu.wav
+       → quasi-silencieux (RMS=0.0056)
+    ⚠  android_602b06a7-31f0-4370-b35a-9cc81d205958-1430739609286-1.7-f-72-hu.wav
+       → clipping (peak=1.000)
+    ⚠  android_70d30513-0ec3-49e4-9976-e85785e85c2d-1431033337523-1.7-m-04-hu.wav
+       → quasi-silencieux (RMS=0.0018)
+    ⚠  android_713a179f-6d17-4fec-8930-c4d2417394e6-1436237844255-1.7-f-04-hu.wav
+       → quasi-silencieux (RMS=0.0076)
+    ⚠  android_72f82079-d990-47a7-ba8f-8e748bd0fe05-1437107015181-1.7-m-04-hu.wav
+       → quasi-silencieux (RMS=0.0054)
+    ⚠  android_7c01e8b7-f3d4-474a-9926-ae34d468de53-1431823974076-1.7-f-04-hu.wav
+       → quasi-silencieux (RMS=0.0052)
+    ⚠  android_7c01e8b7-f3d4-474a-9926-ae34d468de53-1432045912860-1.7-f-04-hu.wav
+       → quasi-silencieux (RMS=0.0068)
+    ⚠  android_8c920fd0-fa9f-4926-bcac-074767dcbfcd-1436856374250-1.7-m-04-hu.wav
+       → quasi-silencieux (RMS=0.0025)
+    ⚠  android_8e616f88-e786-4ed0-9a65-5f033b1b5a8c-1425400158637-1.2-f-72-hu.wav
+       → quasi-silencieux (RMS=0.0085)
+    ... et 94 autres
+
+────────────────────────────────────────────────────────────
+  CLASSE : FATIGUE  (250 fichiers)
+────────────────────────────────────────────────────────────
+  Durée   : moy=6.65s  min=0.00s  max=8.16s  std=1.28s
+  RMS     : moy=0.0626  min=0.0000
+  Silences: 78 fichier(s) quasi-silencieux
+  Problèmes: 144
+
+    ⚠  android_06c4cfa2-7fa6-4fda-91a1-ea186a4acc64-1430029237378-1.7-f-26-ti.wav
+       → quasi-silencieux (RMS=0.0089)
+    ⚠  android_076e33bf-c599-4eee-a6e3-dbc1986ee493-1437288944366-1.7-f-72-lo.wav
+       → quasi-silencieux (RMS=0.0029)
+    ⚠  android_0c8f14a9-6999-485b-97a2-913c1cbf099c-1431028874252-1.7-m-26-sc.wav
+       → quasi-silencieux (RMS=0.0003)
+    ⚠  android_0f257dac-7d6f-4575-9192-e3b4dcd3d4ef-1430185393784-1.7-f-26-lo.wav
+       → clipping (peak=1.000)
+    ⚠  android_0f257dac-7d6f-4575-9192-e3b4dcd3d4ef-1430185476161-1.7-f-26-lo.wav
+       → clipping (peak=1.000)
+    ⚠  android_2a370bc5-c56f-4bc8-ac2c-fc3b9a9dafb6-1431807074875-1.7-f-26-ti.wav
+       → quasi-silencieux (RMS=0.0001)
+    ⚠  android_2de90528-c564-4d2a-b3c2-52657d6c8f5f-1432025425082-1.7-m-04-ch.wav
+       → clipping (peak=1.000)
+    ⚠  android_332787cb-b50a-4cdd-8a64-27f8f12dd327-1435250744982-1.7-f-04-sc.wav
+       → clipping (peak=0.995)
+    ⚠  android_3f61124d-d02c-47dd-a009-44e97e60c4ca-1430759482503-1.7-f-72-lo.wav
+       → quasi-silencieux (RMS=0.0011)
+    ⚠  android_3f61124d-d02c-47dd-a009-44e97e60c4ca-1430761203697-1.7-f-72-lo.wav
+       → quasi-silencieux (RMS=0.0007)
+    ⚠  android_64acb345-a61e-4ef3-a5a6-cf83c04b83f1-1430058990597-1.7-m-72-dc.wav
+       → clipping (peak=1.000)
+    ⚠  android_64acb345-a61e-4ef3-a5a6-cf83c04b83f1-1430059012473-1.7-m-72-dc.wav
+       → clipping (peak=1.000)
+    ⚠  android_7060a4f6-4c0c-494b-912c-ae60158b185a-1436932073731-1.7-f-04-lo.wav
+       → quasi-silencieux (RMS=0.0087)
+    ⚠  android_837fd072-8704-4196-9ff1-1d2c07886e55-1432429468988-1.7-m-22-dc.wav
+       → quasi-silencieux (RMS=0.0035)
+    ⚠  android_837fd072-8704-4196-9ff1-1d2c07886e55-1432429478471-1.7-m-22-dc.wav
+       → quasi-silencieux (RMS=0.0060)
+    ⚠  android_88da3fbd-926b-4ee7-ae8f-85f92f2783b0-1430114359516-1.7-m-04-lo.wav
+       → quasi-silencieux (RMS=0.0059)
+    ⚠  android_993a11b3-a796-46ce-9f8e-7fc8854f9e85-1430724734494-1.7-m-26-ti.wav
+       → quasi-silencieux (RMS=0.0001)
+    ⚠  android_999bf14b-e417-4b44-b746-9253f81efe38-1430813958086-1.7-m-04-ti.wav
+       → quasi-silencieux (RMS=0.0060)
+    ⚠  android_a40b9b8d-e4bc-457a-badf-f38bdbc0c358-1430016981469-1.7-m-26-dc.wav
+       → clipping (peak=1.000)
+    ⚠  android_aeaef6c9-f6e7-4234-97a6-f3658991bb8d-1430727008116-1.7-f-04-sc.wav
+       → quasi-silencieux (RMS=0.0037)
+    ... et 124 autres
+
+────────────────────────────────────────────────────────────
+  CLASSE : PHYSICAL  (200 fichiers)
+────────────────────────────────────────────────────────────
+  Durée   : moy=6.92s  min=6.05s  max=8.22s  std=0.38s
+  RMS     : moy=0.0594  min=0.0010
+  Silences: 38 fichier(s) quasi-silencieux
+  Problèmes: 86
+
+    ⚠  android_5afc6a14-a9d8-45f8-b31d-c79dd87cc8c6-1430757039803-1.7-m-48-bu.wav
+       → clipping (peak=1.000)
+    ⚠  android_89e783af-dea5-4258-a990-1094c687a54c-1430658035133-1.7-m-04-bu.wav
+       → quasi-silencieux (RMS=0.0085)
+    ⚠  android_af30880e-5f98-4dc0-b37a-be6b21fa0ba3-1431240072536-1.7-m-26-bu.wav
+       → clipping (peak=1.000)
+    ⚠  android_ca876169-c078-4a4b-97b7-e4863b55215b-1435078699681-1.7-f-04-bp.wav
+       → quasi-silencieux (RMS=0.0078)
+    ⚠  android_d6cda191-4962-4308-9a36-46d5648a95ed-1431700390946-1.7-m-04-bp.wav
+       → clipping (peak=1.000)
+    ⚠  android_ecc080a5-0124-4174-a218-08820ab503aa-1430092447223-1.7-m-26-bu.wav
+       → quasi-silencieux (RMS=0.0088)
+    ⚠  aug_0001_ios_7E4B9C14-F955-4BED-9B03-7F3096A6CBFF-1430232208-1.0-f-26-bu.wav
+       → clipping (peak=1.000)
+    ⚠  aug_0004_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430128334-1.0-m-72-bp.wav
+       → quasi-silencieux (RMS=0.0049)
+    ⚠  aug_0012_ios_7E4B9C14-F955-4BED-9B03-7F3096A6CBFF-1430540826-1.0-f-26-bu.wav
+       → clipping (peak=1.000)
+    ⚠  aug_0022_belly_pain_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138495-1.0-m-72-bp.wav
+       → quasi-silencieux (RMS=0.0059)
+    ⚠  aug_0024_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138506-1.0-m-72-bp.wav
+       → quasi-silencieux (RMS=0.0079)
+    ⚠  aug_0026_android_ca876169-c078-4a4b-97b7-e4863b55215b-1435078699681-1.7-f-04-bp.wav
+       → quasi-silencieux (RMS=0.0034)
+    ⚠  aug_0027_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138495-1.0-m-72-bp.wav
+       → quasi-silencieux (RMS=0.0059)
+    ⚠  aug_0028_android_af30880e-5f98-4dc0-b37a-be6b21fa0ba3-1431240072536-1.7-m-26-bu.wav
+       → clipping (peak=1.000)
+    ⚠  aug_0030_burping_AEA8AE04-D00E-48A7-8A0B-6D87E2175121-1430563241-1.0-f-72-bu.wav
+       → clipping (peak=1.000)
+    ⚠  aug_0031_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138602-1.0-m-72-bp.wav
+       → quasi-silencieux (RMS=0.0088)
+    ⚠  aug_0033_ios_F15D825B-F861-410B-ACC9-9863C8949217-1428577159-1.0-m-26-bp.wav
+       → quasi-silencieux (RMS=0.0010)
+    ⚠  aug_0036_burping_7E4B9C14-F955-4BED-9B03-7F3096A6CBFF-1430232208-1.0-f-26-bu.wav
+       → clipping (peak=1.000)
+    ⚠  aug_0040_burping_7E4B9C14-F955-4BED-9B03-7F3096A6CBFF-1430540826-1.0-f-26-bu.wav
+       → clipping (peak=1.000)
+    ⚠  aug_0046_ios_5B416CE8-2591-4531-9ADC-86D085B5D48B-1430144841-1.0-m-48-bu.wav
+       → quasi-silencieux (RMS=0.0035)
+    ... et 66 autres
+
+============================================================
+  FICHIERS À SUPPRIMER (critiques)
+============================================================
+  [hungry] android_0e18b07e-760a-4b94-9987-04b00e9cf8c5-1436850664583-1.7-f-26-hu.wav
+    → quasi-silencieux (RMS=0.0012)
+  [hungry] android_129103c7-73da-492e-be7c-5a85387b8344-1430560492488-1.7-m-04-hu.wav
+    → quasi-silencieux (RMS=0.0002)
+  [hungry] android_129103c7-73da-492e-be7c-5a85387b8344-1430560574311-1.7-m-26-hu.wav
+    → quasi-silencieux (RMS=0.0015)
+  [hungry] android_549a46d8-9c84-430e-ade8-97eae2bef787-1430130686288-1.7-m-48-hu.wav
+    → quasi-silencieux (RMS=0.0056)
+  [hungry] android_70d30513-0ec3-49e4-9976-e85785e85c2d-1431033337523-1.7-m-04-hu.wav
+    → quasi-silencieux (RMS=0.0018)
+  [hungry] android_713a179f-6d17-4fec-8930-c4d2417394e6-1436237844255-1.7-f-04-hu.wav
+    → quasi-silencieux (RMS=0.0076)
+  [hungry] android_72f82079-d990-47a7-ba8f-8e748bd0fe05-1437107015181-1.7-m-04-hu.wav
+    → quasi-silencieux (RMS=0.0054)
+  [hungry] android_7c01e8b7-f3d4-474a-9926-ae34d468de53-1431823974076-1.7-f-04-hu.wav
+    → quasi-silencieux (RMS=0.0052)
+  [hungry] android_7c01e8b7-f3d4-474a-9926-ae34d468de53-1432045912860-1.7-f-04-hu.wav
+    → quasi-silencieux (RMS=0.0068)
+  [hungry] android_8c920fd0-fa9f-4926-bcac-074767dcbfcd-1436856374250-1.7-m-04-hu.wav
+    → quasi-silencieux (RMS=0.0025)
+  [hungry] android_8e616f88-e786-4ed0-9a65-5f033b1b5a8c-1425400158637-1.2-f-72-hu.wav
+    → quasi-silencieux (RMS=0.0085)
+  [hungry] android_98124f3c-0d5f-48ee-8a04-e0dbb25c4d74-1431198435513-1.7-f-04-hu.wav
+    → quasi-silencieux (RMS=0.0037)
+  [hungry] android_999bf14b-e417-4b44-b746-9253f81efe38-1430972705879-1.7-m-26-hu.wav
+    → quasi-silencieux (RMS=0.0094)
+  [hungry] android_9fe37482-6a64-401d-b8b9-3e47d6ed9ac0-1430047337342-1.7-f-26-hu.wav
+    → quasi-silencieux (RMS=0.0014)
+  [hungry] android_a0dedcdf-3af3-419e-b606-cb10a42cada7-1430026403348-1.7-f-48-hu.wav
+    → quasi-silencieux (RMS=0.0042)
+  [hungry] android_a0dedcdf-3af3-419e-b606-cb10a42cada7-1430026433494-1.7-f-48-hu.wav
+    → quasi-silencieux (RMS=0.0054)
+  [hungry] android_a56e2494-d2b2-480e-af0b-de9ea8f33572-1436897467690-1.7-f-26-hu.wav
+    → quasi-silencieux (RMS=0.0089)
+  [hungry] android_ae5a462b-5424-4b5b-82d5-07ccb61654ab-1430405436291-1.7-f-04-hu.wav
+    → quasi-silencieux (RMS=0.0069)
+  [hungry] android_b784e9c3-d9a7-41bf-b089-a690e935c063-1434088892879-1.7-m-04-hu.wav
+    → quasi-silencieux (RMS=0.0046)
+  [hungry] android_ca876169-c078-4a4b-97b7-e4863b55215b-1435078678648-1.7-f-04-hu.wav
+    → quasi-silencieux (RMS=0.0032)
+  [hungry] android_d6727dfd-52a9-4daf-b423-e8ed1e8d65c8-1425510545081-1.2-f-26-hu.wav
+    → quasi-silencieux (RMS=0.0003)
+  [hungry] android_d67dba7b-0171-4eb5-a43e-419b58a225e3-1430773776475-1.7-m-04-hu.wav
+    → quasi-silencieux (RMS=0.0005)
+  [hungry] android_d6cda191-4962-4308-9a36-46d5648a95ed-1427879344207-1.5-m-26-hu.wav
+    → quasi-silencieux (RMS=0.0099)
+  [hungry] android_d6cda191-4962-4308-9a36-46d5648a95ed-1429683218580-1.7-m-04-hu.wav
+    → quasi-silencieux (RMS=0.0004)
+  [hungry] hungry_04c3386b-e6bc-4bd0-8456-d46ae21a73fc-1435305829013-1.7-f-26-hu.wav
+    → SR=8000 (attendu 22050)
+    → quasi-silencieux (RMS=0.0076)
+  [hungry] hungry_ae5a462b-5424-4b5b-82d5-07ccb61654ab-1430405436291-1.7-f-04-hu.wav
+    → SR=8000 (attendu 22050)
+    → quasi-silencieux (RMS=0.0069)
+  [hungry] ios_2055632F-25B0-4089-8D53-1733BBC6FF4F-1430125933-1.0-f-26-hu.wav
+    → quasi-silencieux (RMS=0.0035)
+  [hungry] ios_5E01DC60-1DE3-4AF9-A661-7F649EAE457D-1430141136-1.0-f-26-hu.wav
+    → quasi-silencieux (RMS=0.0034)
+  [hungry] ios_7A22229D-06C2-4AAA-9674-DE5DF1906B3A-1436874521-1.1-m-72-hu.wav
+    → quasi-silencieux (RMS=0.0009)
+  [hungry] ios_7CF37029-1040-40B8-ACC9-7E6E5C03AF9B-1429808793-1.0-m-04-hu.wav
+    → quasi-silencieux (RMS=0.0003)
+  [hungry] ios_868D4615-B63E-4B41-9284-08AF67C2C655-1429990829-1.0-m-04-hu.wav
+    → quasi-silencieux (RMS=0.0038)
+  [hungry] ios_990DE219-FCD1-4634-91CE-19AB93E5D2B0-1430214667-1.0-m-04-hu.wav
+    → quasi-silencieux (RMS=0.0075)
+  [hungry] ios_B400D2D0-9FCE-472E-A152-1FF349B9B407-1436845915-1.1-m-04-hu.wav
+    → quasi-silencieux (RMS=0.0074)
+  [fatigue] android_06c4cfa2-7fa6-4fda-91a1-ea186a4acc64-1430029237378-1.7-f-26-ti.wav
+    → quasi-silencieux (RMS=0.0089)
+  [fatigue] android_076e33bf-c599-4eee-a6e3-dbc1986ee493-1437288944366-1.7-f-72-lo.wav
+    → quasi-silencieux (RMS=0.0029)
+  [fatigue] android_0c8f14a9-6999-485b-97a2-913c1cbf099c-1431028874252-1.7-m-26-sc.wav
+    → quasi-silencieux (RMS=0.0003)
+  [fatigue] android_2a370bc5-c56f-4bc8-ac2c-fc3b9a9dafb6-1431807074875-1.7-f-26-ti.wav
+    → quasi-silencieux (RMS=0.0001)
+  [fatigue] android_3f61124d-d02c-47dd-a009-44e97e60c4ca-1430759482503-1.7-f-72-lo.wav
+    → quasi-silencieux (RMS=0.0011)
+  [fatigue] android_3f61124d-d02c-47dd-a009-44e97e60c4ca-1430761203697-1.7-f-72-lo.wav
+    → quasi-silencieux (RMS=0.0007)
+  [fatigue] android_7060a4f6-4c0c-494b-912c-ae60158b185a-1436932073731-1.7-f-04-lo.wav
+    → quasi-silencieux (RMS=0.0087)
+  [fatigue] android_837fd072-8704-4196-9ff1-1d2c07886e55-1432429468988-1.7-m-22-dc.wav
+    → quasi-silencieux (RMS=0.0035)
+  [fatigue] android_837fd072-8704-4196-9ff1-1d2c07886e55-1432429478471-1.7-m-22-dc.wav
+    → quasi-silencieux (RMS=0.0060)
+  [fatigue] android_88da3fbd-926b-4ee7-ae8f-85f92f2783b0-1430114359516-1.7-m-04-lo.wav
+    → quasi-silencieux (RMS=0.0059)
+  [fatigue] android_993a11b3-a796-46ce-9f8e-7fc8854f9e85-1430724734494-1.7-m-26-ti.wav
+    → quasi-silencieux (RMS=0.0001)
+  [fatigue] android_999bf14b-e417-4b44-b746-9253f81efe38-1430813958086-1.7-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0060)
+  [fatigue] android_aeaef6c9-f6e7-4234-97a6-f3658991bb8d-1430727008116-1.7-f-04-sc.wav
+    → quasi-silencieux (RMS=0.0037)
+  [fatigue] android_c15d83e2-f934-4d99-9775-eb9a29adff6c-1430298812251-1.7-m-72-lo.wav
+    → quasi-silencieux (RMS=0.0022)
+  [fatigue] android_c25f950a-babe-4425-a544-98387876e0fc-1430764386472-1.7-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0049)
+  [fatigue] android_c42e76b9-a4c1-48f6-a91d-27ab83015874-1430706751039-1.7-f-72-dc.wav
+    → quasi-silencieux (RMS=0.0001)
+  [fatigue] android_d2d67a70-dc24-46b2-99d8-c137f700848c-1436852581895-1.7-f-26-ti.wav
+    → quasi-silencieux (RMS=0.0067)
+  [fatigue] android_d6cda191-4962-4308-9a36-46d5648a95ed-1426942891562-1.4-f-48-dc.wav
+    → quasi-silencieux (RMS=0.0060)
+  [fatigue] android_d6cda191-4962-4308-9a36-46d5648a95ed-1427029828938-1.4-m-26-dc.wav
+    → quasi-silencieux (RMS=0.0009)
+  [fatigue] android_dc5429de-26b4-48e2-bc47-bc607b9bba06-1430741957659-1.7-f-72-lo.wav
+    → quasi-silencieux (RMS=0.0058)
+  [fatigue] android_eea17285-4ab9-4d34-a2f5-55fc8c866ac6-1431887695278-1.7-f-26-ti.wav
+    → quasi-silencieux (RMS=0.0018)
+  [fatigue] android_f29c8526-92ea-450c-aaf3-965b99725dc7-1437001374115-1.7-f-26-ch.wav
+    → quasi-silencieux (RMS=0.0016)
+  [fatigue] android_f29c8526-92ea-450c-aaf3-965b99725dc7-1437001388513-1.7-f-04-ch.wav
+    → quasi-silencieux (RMS=0.0014)
+  [fatigue] android_f29c8526-92ea-450c-aaf3-965b99725dc7-1437001432478-1.7-f-04-dc.wav
+    → quasi-silencieux (RMS=0.0027)
+  [fatigue] aug_0002_ios_F15D825B-F861-410B-ACC9-9863C8949217-1427012195-1.0-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0064)
+  [fatigue] aug_0004_android_c25f950a-babe-4425-a544-98387876e0fc-1430764386472-1.7-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0032)
+  [fatigue] aug_0008_android_c15d83e2-f934-4d99-9775-eb9a29adff6c-1430298812251-1.7-m-72-lo.wav
+    → quasi-silencieux (RMS=0.0021)
+  [fatigue] aug_0010_android_eea17285-4ab9-4d34-a2f5-55fc8c866ac6-1431887695278-1.7-f-26-ti.wav
+    → quasi-silencieux (RMS=0.0018)
+  [fatigue] aug_0015_ios_CF7F6316-019B-4B3C-9EE1-A62EB5F1D0EE-1427123764-1.0-f-72-ti.wav
+    → quasi-silencieux (RMS=0.0026)
+  [fatigue] aug_0017_android_f29c8526-92ea-450c-aaf3-965b99725dc7-1437001374115-1.7-f-26-ch.wav
+    → quasi-silencieux (RMS=0.0011)
+  [fatigue] aug_0018_android_d2d67a70-dc24-46b2-99d8-c137f700848c-1436852581895-1.7-f-26-ti.wav
+    → quasi-silencieux (RMS=0.0047)
+  [fatigue] aug_0021_android_be21ef2a-a415-4e8b-bfe6-731bf9956e2c-1431320938449-1.7-f-26-lo.wav
+    → quasi-silencieux (RMS=0.0064)
+  [fatigue] aug_0022_ios_F15D825B-F861-410B-ACC9-9863C8949217-1427012073-1.0-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0044)
+  [fatigue] aug_0023_ios_868D4615-B63E-4B41-9284-08AF67C2C655-1429990838-1.0-m-04-ch.wav
+    → quasi-silencieux (RMS=0.0051)
+  [fatigue] aug_0025_ios_665BDF6D-2897-49F9-8AD0-978B3B2A0468-1430530227-1.0-m-26-dc.wav
+    → quasi-silencieux (RMS=0.0053)
+  [fatigue] aug_0026_ios_F15D825B-F861-410B-ACC9-9863C8949217-1426967021-1.0-f-72-dc.wav
+    → quasi-silencieux (RMS=0.0053)
+  [fatigue] aug_0035_android_d6cda191-4962-4308-9a36-46d5648a95ed-1427029828938-1.4-m-26-dc.wav
+    → quasi-silencieux (RMS=0.0006)
+  [fatigue] aug_0037_ios_F15D825B-F861-410B-ACC9-9863C8949217-1428577521-1.0-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0010)
+  [fatigue] aug_0046_ios_F15D825B-F861-410B-ACC9-9863C8949217-1427012192-1.0-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0062)
+  [fatigue] aug_0050_ios_D4665929-8695-4655-927F-63F09B2D4CB8-1430726273-1.0-f-26-ti.wav
+    → quasi-silencieux (RMS=0.0017)
+  [fatigue] aug_0051_ios_F15D825B-F861-410B-ACC9-9863C8949217-1427123522-1.0-f-72-ti.wav
+    → quasi-silencieux (RMS=0.0020)
+  [fatigue] discomfort_665BDF6D-2897-49F9-8AD0-978B3B2A0468-1430530218-1.0-m-26-dc.wav
+    → SR=8000 (attendu 22050)
+    → quasi-silencieux (RMS=0.0089)
+  [fatigue] discomfort_837fd072-8704-4196-9ff1-1d2c07886e55-1432429478471-1.7-m-22-dc.wav
+    → SR=8000 (attendu 22050)
+    → quasi-silencieux (RMS=0.0060)
+  [fatigue] discomfort_d6cda191-4962-4308-9a36-46d5648a95ed-1426942891562-1.4-f-48-dc.wav
+    → SR=8000 (attendu 22050)
+    → quasi-silencieux (RMS=0.0060)
+  [fatigue] ios_131D2346-92AD-42C3-BB28-B87FDEDD3AA4-1428513247-1.0-f-04-lo.wav
+    → quasi-silencieux (RMS=0.0021)
+  [fatigue] ios_35A0B443-7BEB-46CA-8CE2-B36FBBE16C72-1430162568-1.0-f-72-ti.wav
+    → quasi-silencieux (RMS=0.0013)
+  [fatigue] ios_665BDF6D-2897-49F9-8AD0-978B3B2A0468-1430530218-1.0-m-26-dc.wav
+    → quasi-silencieux (RMS=0.0090)
+  [fatigue] ios_665BDF6D-2897-49F9-8AD0-978B3B2A0468-1430530227-1.0-m-26-dc.wav
+    → quasi-silencieux (RMS=0.0080)
+  [fatigue] ios_868D4615-B63E-4B41-9284-08AF67C2C655-1429990838-1.0-m-04-ch.wav
+    → quasi-silencieux (RMS=0.0050)
+  [fatigue] ios_8EAD93F7-E5D9-4969-B51C-168380BA2164-1430098190-1.0-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0059)
+  [fatigue] ios_AE02C934-F4E5-4C73-818D-56AA6887EC18-1430279481-1.0-m-26-dc.wav
+    → quasi-silencieux (RMS=0.0059)
+  [fatigue] ios_C5127741-5897-468C-A543-7F1B72569F0E-1427294402-1.0-f-72-ch.wav
+    → quasi-silencieux (RMS=0.0003)
+  [fatigue] ios_CF7F6316-019B-4B3C-9EE1-A62EB5F1D0EE-1427123757-1.0-f-72-ti.wav
+    → quasi-silencieux (RMS=0.0012)
+  [fatigue] ios_CF7F6316-019B-4B3C-9EE1-A62EB5F1D0EE-1427123764-1.0-f-72-ti.wav
+    → quasi-silencieux (RMS=0.0026)
+  [fatigue] ios_CF7F6316-019B-4B3C-9EE1-A62EB5F1D0EE-1427123778-1.0-m-22-dc.wav
+    → quasi-silencieux (RMS=0.0050)
+  [fatigue] ios_D4665929-8695-4655-927F-63F09B2D4CB8-1430726273-1.0-f-26-ti.wav
+    → quasi-silencieux (RMS=0.0026)
+  [fatigue] ios_D4665929-8695-4655-927F-63F09B2D4CB8-1430726940-1.0-f-26-ti.wav
+    → quasi-silencieux (RMS=0.0097)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1426958827-1.0-f-26-ti.wav
+    → quasi-silencieux (RMS=0.0090)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1426966958-1.0-f-72-dc.wav
+    → quasi-silencieux (RMS=0.0075)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1426967021-1.0-f-72-dc.wav
+    → quasi-silencieux (RMS=0.0053)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1427011983-1.0-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0083)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1427012070-1.0-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0043)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1427012073-1.0-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0049)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1427012076-1.0-m-04-ti.wav
+    → trop court (0.64s)
+    → quasi-silencieux (RMS=0.0015)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1427012078-1.0-m-04-ti.wav
+    → trop court (0.36s)
+    → quasi-silencieux (RMS=0.0021)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1427012079-1.0-m-04-ti.wav
+    → trop court (0.00s)
+    → quasi-silencieux (RMS=0.0000)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1427012192-1.0-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0080)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1427012195-1.0-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0084)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1427012197-1.0-m-04-ti.wav
+    → trop court (0.00s)
+    → quasi-silencieux (RMS=0.0000)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1427123522-1.0-f-72-ti.wav
+    → quasi-silencieux (RMS=0.0027)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1427127352-1.0-m-22-dc.wav
+    → quasi-silencieux (RMS=0.0010)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1427127385-1.0-m-22-dc.wav
+    → quasi-silencieux (RMS=0.0045)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1428577415-1.0-f-48-lo.wav
+    → quasi-silencieux (RMS=0.0017)
+  [fatigue] ios_F15D825B-F861-410B-ACC9-9863C8949217-1428577521-1.0-m-04-ti.wav
+    → quasi-silencieux (RMS=0.0010)
+  [fatigue] ios_F2818826-74EC-41BE-A9A8-134595494738-1430830258-1.0-m-26-ti.wav
+    → quasi-silencieux (RMS=0.0081)
+  [fatigue] tired_06c4cfa2-7fa6-4fda-91a1-ea186a4acc64-1430029237378-1.7-f-26-ti.wav
+    → SR=8000 (attendu 22050)
+    → quasi-silencieux (RMS=0.0089)
+  [fatigue] tired_D4665929-8695-4655-927F-63F09B2D4CB8-1430726940-1.0-f-26-ti.wav
+    → SR=8000 (attendu 22050)
+    → quasi-silencieux (RMS=0.0096)
+  [fatigue] tired_eea17285-4ab9-4d34-a2f5-55fc8c866ac6-1431887695278-1.7-f-26-ti.wav
+    → SR=8000 (attendu 22050)
+    → quasi-silencieux (RMS=0.0018)
+  [physical] android_89e783af-dea5-4258-a990-1094c687a54c-1430658035133-1.7-m-04-bu.wav
+    → quasi-silencieux (RMS=0.0085)
+  [physical] android_ca876169-c078-4a4b-97b7-e4863b55215b-1435078699681-1.7-f-04-bp.wav
+    → quasi-silencieux (RMS=0.0078)
+  [physical] android_ecc080a5-0124-4174-a218-08820ab503aa-1430092447223-1.7-m-26-bu.wav
+    → quasi-silencieux (RMS=0.0088)
+  [physical] aug_0004_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430128334-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0049)
+  [physical] aug_0022_belly_pain_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138495-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0059)
+  [physical] aug_0024_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138506-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0079)
+  [physical] aug_0026_android_ca876169-c078-4a4b-97b7-e4863b55215b-1435078699681-1.7-f-04-bp.wav
+    → quasi-silencieux (RMS=0.0034)
+  [physical] aug_0027_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138495-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0059)
+  [physical] aug_0031_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138602-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0088)
+  [physical] aug_0033_ios_F15D825B-F861-410B-ACC9-9863C8949217-1428577159-1.0-m-26-bp.wav
+    → quasi-silencieux (RMS=0.0010)
+  [physical] aug_0046_ios_5B416CE8-2591-4531-9ADC-86D085B5D48B-1430144841-1.0-m-48-bu.wav
+    → quasi-silencieux (RMS=0.0035)
+  [physical] aug_0048_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430128367-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0027)
+  [physical] aug_0049_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138480-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0075)
+  [physical] aug_0051_android_ecc080a5-0124-4174-a218-08820ab503aa-1430092447223-1.7-m-26-bu.wav
+    → quasi-silencieux (RMS=0.0061)
+  [physical] aug_0052_android_89e783af-dea5-4258-a990-1094c687a54c-1430658035133-1.7-m-04-bu.wav
+    → quasi-silencieux (RMS=0.0060)
+  [physical] aug_0054_ios_4CD5903D-E2CE-401E-B898-D873C763F44B-1430727770-1.0-m-26-bu.wav
+    → quasi-silencieux (RMS=0.0013)
+  [physical] aug_0071_ios_7A864194-4B6B-4850-ABBF-0C2A8170107B-1436846915-1.1-f-26-bu.wav
+    → quasi-silencieux (RMS=0.0081)
+  [physical] aug_0072_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430128334-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0048)
+  [physical] aug_0090_belly_pain_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138495-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0089)
+  [physical] aug_0092_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138506-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0090)
+  [physical] aug_0094_android_ca876169-c078-4a4b-97b7-e4863b55215b-1435078699681-1.7-f-04-bp.wav
+    → quasi-silencieux (RMS=0.0032)
+  [physical] aug_0095_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138495-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0056)
+  [physical] aug_0099_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138602-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0077)
+  [physical] aug_0101_ios_F15D825B-F861-410B-ACC9-9863C8949217-1428577159-1.0-m-26-bp.wav
+    → quasi-silencieux (RMS=0.0015)
+  [physical] aug_0102_burping_7A864194-4B6B-4850-ABBF-0C2A8170107B-1436846915-1.1-f-26-bu.wav
+    → quasi-silencieux (RMS=0.0081)
+  [physical] aug_0114_ios_5B416CE8-2591-4531-9ADC-86D085B5D48B-1430144841-1.0-m-48-bu.wav
+    → quasi-silencieux (RMS=0.0035)
+  [physical] aug_0116_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430128367-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0028)
+  [physical] aug_0117_ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138480-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0050)
+  [physical] aug_0119_android_ecc080a5-0124-4174-a218-08820ab503aa-1430092447223-1.7-m-26-bu.wav
+    → quasi-silencieux (RMS=0.0059)
+  [physical] aug_0120_android_89e783af-dea5-4258-a990-1094c687a54c-1430658035133-1.7-m-04-bu.wav
+    → quasi-silencieux (RMS=0.0029)
+  [physical] aug_0122_ios_4CD5903D-E2CE-401E-B898-D873C763F44B-1430727770-1.0-m-26-bu.wav
+    → quasi-silencieux (RMS=0.0012)
+  [physical] belly_pain_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138495-1.0-m-72-bp.wav
+    → SR=8000 (attendu 22050)
+    → quasi-silencieux (RMS=0.0092)
+  [physical] ios_4CD5903D-E2CE-401E-B898-D873C763F44B-1430727770-1.0-m-26-bu.wav
+    → quasi-silencieux (RMS=0.0020)
+  [physical] ios_5B416CE8-2591-4531-9ADC-86D085B5D48B-1430144841-1.0-m-48-bu.wav
+    → quasi-silencieux (RMS=0.0053)
+  [physical] ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430128334-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0073)
+  [physical] ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430128367-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0040)
+  [physical] ios_643D64AD-B711-469A-AF69-55C0D5D3E30F-1430138495-1.0-m-72-bp.wav
+    → quasi-silencieux (RMS=0.0092)
+  [physical] ios_F15D825B-F861-410B-ACC9-9863C8949217-1428577159-1.0-m-26-bp.wav
+    → quasi-silencieux (RMS=0.0015)
+
+============================================================

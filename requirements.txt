@@ -1,0 +1,28 @@
+# Audio
+librosa==0.10.2
+soundfile==0.12.1
+audiomentations==0.36.0
+
+# ML classique
+scikit-learn==1.5.2
+xgboost==2.1.1
+
+# Deep Learning (Apple Silicon)
+torch==2.3.1
+torchaudio==2.3.1
+
+# Data / Viz
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Notebooks
+jupyter==1.1.1
+ipykernel==6.29.5
+
+# Tracking expériences
+mlflow==2.16.0
+
+# Utilitaires
+tqdm==4.66.5
